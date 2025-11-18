@@ -43,11 +43,28 @@ public class PatientDao {
 	} 
 	
 	
-//	public List<Patient> getPatient(String name){
-//		
-//		t1.query("select * from Patient where name ='"+name+"'", null);
-//		return null;
-//	}
+	public List<Patient> display(String x ) {
+		List<Patient> p1=t1.query("select * from patient where doctor ='"+x+"'", new fetchPatient());
+		
+		return p1;
+
+	}
+
+
+	public void delPatient(String name) {
+		t1.update("delete from Patient where name='"+name+"'");
+		
+	}
+
+
+	public List<Patient> editPatient(String name) {
+		List<Patient> l1= t1.query("select * from Patient where name='"+name+"'", new FetchRecord());
+		return l1;
+		
+	}
+
+	
+	
 	
 	
 

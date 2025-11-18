@@ -83,12 +83,12 @@
         <a href="#">Prescriptions</a>
         <a href="#">Profile</a>
         <hr>
-        <a href="doctorLogin.jsp" class="logout-btn text-center">Logout</a>
+        <a href="DoctorLogin"  class="logout-btn text-center">Logout</a>
     </div>
 
     <!-- Main Content -->
     <div class="content">
-        <h2>Welcome, Dr. <%= request.getAttribute("name") != null ? request.getAttribute("doctorName") : "John Doe" %> 👋</h2>
+        <h2>Welcome, ${kk}</h2>
         <p class="text-muted">Here’s an overview of your daily activities</p>
 
         <div class="row mt-4">
